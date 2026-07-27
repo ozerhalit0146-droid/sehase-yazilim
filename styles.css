@@ -1724,6 +1724,46 @@ h4 {
   gap: 16px;
 }
 
+.contact-phone-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.contact-phone-list a {
+  display: grid;
+  gap: 2px;
+  border: 1px solid rgba(15, 118, 110, 0.18);
+  border-radius: 8px;
+  background: white;
+  padding: 13px;
+  transition:
+    border-color 180ms ease,
+    box-shadow 180ms ease,
+    transform 180ms ease;
+}
+
+.contact-phone-list a:hover {
+  border-color: #25d366;
+  box-shadow: 0 12px 28px rgba(37, 211, 102, 0.14);
+  transform: translateY(-2px);
+}
+
+.contact-phone-list span {
+  color: #128c4a;
+  font-size: 0.72rem;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.contact-phone-list strong {
+  color: var(--ink);
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
 label {
   display: grid;
   gap: 8px;
@@ -2148,6 +2188,10 @@ textarea:focus {
   }
 
   #mobile-solution .mobile-model-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-phone-list {
     grid-template-columns: 1fr;
   }
 
