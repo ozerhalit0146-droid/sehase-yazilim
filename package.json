@@ -2,12 +2,21 @@
   "name": "sehase-yazilim",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "dev": "vinext dev",
+    "build": "node scripts/prepare-public.mjs && vinext build",
+    "start": "vinext start"
+  },
+  "dependencies": {
+    "react": "latest",
+    "react-dom": "latest",
+    "react-server-dom-webpack": "latest",
+    "vinext": "latest"
   },
   "devDependencies": {
-    "vite": "^7.0.0"
+    "@vitejs/plugin-react": "latest",
+    "@vitejs/plugin-rsc": "latest",
+    "vite": "latest"
   }
 }
