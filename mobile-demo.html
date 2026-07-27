@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fabrika Mobil Uygulama Demo | Sehase Yazılım</title>
+    <meta
+      name="description"
+      content="Sehase Yazılım mobil uygulama demosu: fabrika ve şirket operasyonları için görev, vardiya ve üretim takip ekranları."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="mobile-demo.css" />
+  </head>
+  <body>
+    <main class="mobile-demo-shell">
+      <section class="demo-intro">
+        <a href="index.html">Sehase Yazılım Demo</a>
+        <span class="eyebrow">Şirket / fabrika mobil uygulaması</span>
+        <h1>Operasyon, görev ve üretim takibi tek uygulamada.</h1>
+        <p>
+          Bu örnek; fabrika, depo, saha ekibi veya kurumsal operasyonlar için
+          tasarlanabilecek mobil uygulama ekranlarını gösterir.
+        </p>
+      </section>
+
+      <section class="phone-showcase">
+        <div class="app-phone-frame">
+          <div class="phone-notch"></div>
+          <div class="app-screen">
+            <header class="app-top">
+              <div>
+                <small>Hoş geldin</small>
+                <strong>Operasyon Paneli</strong>
+              </div>
+              <span>08:42</span>
+            </header>
+
+            <section class="screen-view active" data-view="home">
+              <div class="status-card">
+                <span>Üretim verimliliği</span>
+                <strong>87%</strong>
+                <div class="progress"><i style="width: 87%"></i></div>
+              </div>
+              <div class="stat-grid">
+                <article><span>Aktif hat</span><strong>6</strong></article>
+                <article><span>Açık görev</span><strong>18</strong></article>
+              </div>
+              <div class="line-card">
+                <span>Hat A3</span>
+                <strong>Paketleme devam ediyor</strong>
+                <small>Son kontrol: 4 dk önce</small>
+              </div>
+            </section>
+
+            <section class="screen-view" data-view="tasks">
+              <h2>Görevler</h2>
+              <div class="task-list">
+                <article><strong>Hat A3 kalite kontrol</strong><span>Öncelik: yüksek</span></article>
+                <article><strong>Depo sevkiyat hazırlığı</strong><span>Termin: 16:30</span></article>
+                <article><strong>Makine bakım kaydı</strong><span>Durum: beklemede</span></article>
+              </div>
+            </section>
+
+            <section class="screen-view" data-view="shift">
+              <h2>Vardiya</h2>
+              <div class="shift-card">
+                <span>Bugünkü vardiya</span>
+                <strong>08:00 - 16:00</strong>
+                <small>12 personel aktif</small>
+              </div>
+              <div class="person-list">
+                <article><span>Ayşe K.</span><strong>Hat A</strong></article>
+                <article><span>Murat T.</span><strong>Depo</strong></article>
+                <article><span>Elif Y.</span><strong>Kalite</strong></article>
+              </div>
+            </section>
+
+            <section class="screen-view" data-view="alerts">
+              <h2>Bildirimler</h2>
+              <div class="alert-list">
+                <article><strong>Stok uyarısı</strong><span>Ambalaj stoğu %18 seviyesinde.</span></article>
+                <article><strong>Bakım talebi</strong><span>Forklift periyodik kontrol bekliyor.</span></article>
+                <article><strong>Sevkiyat</strong><span>17:00 çıkışı için onay bekleniyor.</span></article>
+              </div>
+            </section>
+
+            <nav class="app-tabs" aria-label="Uygulama sekmeleri">
+              <button class="active" type="button" data-target="home">Özet</button>
+              <button type="button" data-target="tasks">Görev</button>
+              <button type="button" data-target="shift">Vardiya</button>
+              <button type="button" data-target="alerts">Uyarı</button>
+            </nav>
+          </div>
+        </div>
+
+        <div class="demo-notes">
+          <span class="eyebrow">Uygulama kapsamı</span>
+          <h2>Şirketin günlük operasyonunu mobilde izlenebilir hale getirir.</h2>
+          <div class="note-grid">
+            <article><strong>Görev yönetimi</strong><p>Personel, hat, saha veya depo görevleri takip edilebilir.</p></article>
+            <article><strong>Vardiya takibi</strong><p>Aktif ekip, çalışma saatleri ve görev dağılımı görülebilir.</p></article>
+            <article><strong>Bildirim sistemi</strong><p>Stok, bakım, sevkiyat ve acil durum uyarıları gönderilebilir.</p></article>
+            <article><strong>Yönetim paneli</strong><p>Mobil uygulama web paneliyle birlikte çalışacak şekilde tasarlanabilir.</p></article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="mobile-demo.js"></script>
+  </body>
+</html>

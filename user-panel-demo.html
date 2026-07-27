@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>İş Takip Paneli | Sehase Yazılım</title>
+    <meta
+      name="description"
+      content="Sehase Yazılım iş takip paneli; talep, teklif, ödeme, görev ve süreç takibi için yönetim paneli arayüzü."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="user-panel-demo.css" />
+  </head>
+  <body>
+    <aside class="panel-sidebar">
+      <a class="panel-brand" href="index.html#showcase">
+        <span>S</span>
+        <strong>Sehase Panel</strong>
+      </a>
+      <nav aria-label="Panel menüsü">
+        <a class="active" href="#dashboard">Genel Bakış</a>
+        <a href="#records">Kayıtlar</a>
+        <a href="#tasks">Görevler</a>
+        <a href="#reports">Raporlar</a>
+      </nav>
+      <div class="sidebar-note">
+        <span>Panel özeti</span>
+        <p>Talep, teklif, görev ve teslim süreçleri tek merkezde takip edilir.</p>
+      </div>
+    </aside>
+
+    <main class="panel-main" id="dashboard">
+      <header class="panel-topbar">
+        <div>
+          <p>İş takip paneli</p>
+          <h1>Talep, teklif ve görev durumları tek ekranda.</h1>
+        </div>
+        <a class="back-link" href="index.html#contact">Teklif al</a>
+      </header>
+
+      <section class="metric-grid" aria-label="Panel özetleri">
+        <article>
+          <span>Yeni talep</span>
+          <strong>24</strong>
+          <small>Bu hafta +%18</small>
+        </article>
+        <article>
+          <span>Aktif kayıt</span>
+          <strong>86</strong>
+          <small>12 süreç teslim aşamasında</small>
+        </article>
+        <article>
+          <span>Bekleyen teklif</span>
+          <strong>17</strong>
+          <small>5 teklif onay bekliyor</small>
+        </article>
+        <article>
+          <span>Aylık dönüşüm</span>
+          <strong>%42</strong>
+          <small>Görüşmeden sözleşmeye</small>
+        </article>
+      </section>
+
+      <section class="panel-layout">
+        <div class="records-card" id="records">
+          <div class="section-title">
+            <div>
+              <p>Kayıt yönetimi</p>
+              <h2>Takip listesi</h2>
+            </div>
+            <div class="filter-tabs" aria-label="Kayıt filtreleri">
+              <button class="active" type="button" data-filter="all">Tümü</button>
+              <button type="button" data-filter="Yeni">Yeni</button>
+              <button type="button" data-filter="Teklif">Teklif</button>
+              <button type="button" data-filter="Aktif">Aktif</button>
+              <button type="button" data-filter="Tamamlandı">Tamamlandı</button>
+            </div>
+          </div>
+
+          <div class="record-list" aria-live="polite"></div>
+        </div>
+
+        <aside class="detail-card">
+          <div>
+            <p>Kayıt detayı</p>
+            <h2 class="detail-name">Nova Cafe</h2>
+            <span class="detail-status">Aktif</span>
+          </div>
+          <dl>
+            <div>
+              <dt>İhtiyaç</dt>
+              <dd class="detail-need">QR menü + sipariş paneli</dd>
+            </div>
+            <div>
+              <dt>Sorumlu</dt>
+              <dd class="detail-owner">Halit Özer</dd>
+            </div>
+            <div>
+              <dt>Son görüşme</dt>
+              <dd class="detail-date">10 Temmuz 2026</dd>
+            </div>
+          </dl>
+          <div class="progress-box">
+            <span>Proje ilerleme</span>
+            <div class="progress-track"><i class="detail-progress" style="width: 68%"></i></div>
+            <strong class="detail-progress-text">%68</strong>
+          </div>
+          <div class="note-box">
+            <span>Son not</span>
+            <p class="detail-note">Menü görselleri alındı. Masa siparişi ekranı test ediliyor.</p>
+          </div>
+        </aside>
+      </section>
+
+      <section class="bottom-grid">
+        <article class="tasks-card" id="tasks">
+          <div class="section-title">
+            <div>
+              <p>Operasyon</p>
+              <h2>Bugünkü görevler</h2>
+            </div>
+          </div>
+          <ul>
+            <li>
+              <span></span>
+              <div>
+                <strong>QR menü ürün fotoğraflarını kontrol et</strong>
+                <small>Nova Cafe · 14:00</small>
+              </div>
+            </li>
+            <li>
+              <span></span>
+              <div>
+                <strong>Teklif revizesini hazırla</strong>
+                <small>Mira Klinik · 16:30</small>
+              </div>
+            </li>
+            <li>
+              <span></span>
+              <div>
+                <strong>Mobil panel test notlarını kapat</strong>
+                <small>Atlas Lojistik · Yarın</small>
+              </div>
+            </li>
+          </ul>
+        </article>
+
+        <article class="reports-card" id="reports">
+          <div class="section-title">
+            <div>
+              <p>Raporlama</p>
+              <h2>Süreç özeti</h2>
+            </div>
+          </div>
+          <div class="bar-chart" aria-label="Süreç raporu">
+            <span style="height: 42%"><i>Yeni</i></span>
+            <span style="height: 66%"><i>Teklif</i></span>
+            <span style="height: 84%"><i>Aktif</i></span>
+            <span style="height: 58%"><i>Teslim</i></span>
+            <span style="height: 74%"><i>Destek</i></span>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="user-panel-demo.js"></script>
+  </body>
+</html>

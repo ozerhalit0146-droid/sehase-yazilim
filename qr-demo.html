@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nova Cafe QR Menü Demo | Sehase Yazılım</title>
+    <meta
+      name="description"
+      content="Sehase Yazılım QR menü demosu: restoranlarda kullanılabilecek örnek dijital menü deneyimi."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="qr-demo.css" />
+  </head>
+  <body>
+    <main class="qr-app">
+      <section class="restaurant-hero">
+        <div class="hero-overlay">
+          <a class="powered" href="index.html">Sehase Yazılım Demo</a>
+          <div class="hero-grid">
+            <div>
+              <span class="open-status">Açık · Masa 12</span>
+              <h1>Nova Cafe & Bistro</h1>
+              <p>Dijital menü deneyimi: ürünler, kategoriler, sipariş notu ve masa akışı tek ekranda.</p>
+            </div>
+            <div class="hero-video-panel">
+              <div class="video-preview hero-video" aria-label="Restoran tanıtım videosu alanı">
+                <video
+                  autoplay
+                  muted
+                  loop
+                  playsinline
+                  poster="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=80"
+                >
+                  <source
+                    src="https://videos.pexels.com/video-files/3195650/3195650-uhd_2560_1440_25fps.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+                <span class="video-badge">Tanıtım videosu</span>
+              </div>
+              <strong>Restoran tanıtım videosu</strong>
+              <small>Pro pakette giriş ekranına kısa video alanı eklenebilir.</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience-strip" aria-label="QR menü deneyimi">
+        <div>
+          <strong>Hızlı erişim</strong>
+          <span>QR okutulur, menü telefon ekranında açılır.</span>
+        </div>
+        <div>
+          <strong>Videolu ürün alanı</strong>
+          <span>Öne çıkan ürünler kısa video/animasyon hissiyle sunulabilir.</span>
+        </div>
+        <div>
+          <strong>Siparişe hazır</strong>
+          <span>Sepet, masa numarası ve garson paneli bağlanabilir.</span>
+        </div>
+      </section>
+
+      <section class="menu-toolbar" aria-label="Menü kategorileri">
+        <button class="qr-category active" type="button" data-category="all">Tümü</button>
+        <button class="qr-category" type="button" data-category="food">Yemekler</button>
+        <button class="qr-category" type="button" data-category="drink">İçecekler</button>
+        <button class="qr-category" type="button" data-category="dessert">Tatlılar</button>
+        <button class="qr-category" type="button" data-category="special">Öne çıkan</button>
+      </section>
+
+      <section class="menu-content">
+        <div>
+          <section class="featured-video-card">
+            <div class="video-preview" aria-label="Videolu ürün tanıtımı">
+              <img
+                src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=1100&q=80"
+                alt="Izgara bonfile videolu ürün tanıtımı"
+              />
+              <span class="play-badge">▶</span>
+            </div>
+            <div>
+              <span>Videolu ürün örneği</span>
+              <h2>Şefin önerisi: Izgara Bonfile</h2>
+              <p>
+                Pro paketlerde öne çıkan ürünlere kısa video alanı eklenebilir. Ziyaretçi ürünü
+                yalnızca okumaz; sunumu, porsiyonu ve atmosferi daha hızlı algılar.
+              </p>
+            </div>
+          </section>
+
+          <div class="section-title">
+            <span>Bugünün menüsü</span>
+            <h2>Fotoğraflı ürünler</h2>
+          </div>
+          <div class="qr-product-grid" aria-live="polite"></div>
+        </div>
+
+        <aside class="order-card" aria-label="Demo sepet">
+          <span class="order-label">Demo sipariş</span>
+          <h2>Masa 12</h2>
+          <label class="order-note">
+            Sipariş notu
+            <textarea rows="3" placeholder="Örn: Soğansız olsun, içecek buzsuz gelsin."></textarea>
+          </label>
+          <div class="qr-cart-empty">Ürün ekleyince sepet burada oluşur.</div>
+          <div class="qr-cart-items"></div>
+          <div class="service-choice" aria-label="Servis tercihi">
+            <button class="active" type="button">Masaya gelsin</button>
+            <button type="button">Kasada öde</button>
+          </div>
+          <div class="order-total">
+            <span>Toplam</span>
+            <strong class="qr-total">₺0</strong>
+          </div>
+          <button class="send-order" type="button">Garsona ilet</button>
+          <p>Gerçek projede bu adım garson paneline, ödeme ekranına veya WhatsApp siparişine bağlanabilir.</p>
+        </aside>
+      </section>
+
+      <section class="venue-gallery">
+        <div class="section-title">
+          <span>Mekan tanıtım alanları</span>
+          <h2>Menü dışında işletmenin imkanları da tanıtılır.</h2>
+          <p>Restoran salonu, lavabo, çocuk oyun alanı, bahçe veya özel oda gibi bölümler QR menü içinde fotoğraflı tanıtılabilir.</p>
+        </div>
+        <div class="venue-grid">
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+              alt="Restoran salon alanı"
+            />
+            <div><span>Salon</span><strong>Geniş oturma alanı</strong></div>
+          </article>
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80"
+              alt="Lavabo ve tuvalet alanı"
+            />
+            <div><span>Lavabo / WC</span><strong>Temiz ve erişilebilir alan</strong></div>
+          </article>
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1596464716127-f2a82984de30?auto=format&fit=crop&w=900&q=80"
+              alt="Çocuk oyun parkı alanı"
+            />
+            <div><span>Oyun alanı</span><strong>Aileler için çocuk bölümü</strong></div>
+          </article>
+          <article>
+            <img
+              src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?auto=format&fit=crop&w=900&q=80"
+              alt="Bahçe ve dış mekan alanı"
+            />
+            <div><span>Bahçe</span><strong>Açık hava oturma düzeni</strong></div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <script src="qr-demo.js"></script>
+  </body>
+</html>

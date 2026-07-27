@@ -1,0 +1,921 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sehase Yazılım | Web, Mobil Uygulama ve İşletme Yazılımları</title>
+    <meta
+      name="description"
+      content="Sehase Yazılım; işletmeler için web sitesi, mobil uygulama, QR menü, ödeme sistemi ve özel yönetim paneli geliştirir."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=4" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Sehase Yazılım ana sayfa">
+        <span class="brand-mark">S</span>
+        <span>Sehase Yazılım</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" aria-label="Ana menü">
+        <a href="#services">Çözümler</a>
+        <a href="#showcase">Örnekler</a>
+        <a href="#process">Süreç</a>
+        <a href="about.html">Biz Kimiz</a>
+        <a href="#contact">Teklif Al</a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Sehase Yazılım</p>
+          <h1>Web, mobil ve işletme yazılımları.</h1>
+          <p>
+            Sehase Yazılım; web sitesi, QR menü, e-ticaret, mobil uygulama ve özel
+            yönetim paneli ihtiyaçlarını tek bir plan içinde ele alır. İhtiyacı netleştirir,
+            tasarımı hazırlar ve yayına alınabilir sistemler geliştirir.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#services">Çözümleri incele</a>
+            <a class="button secondary" href="#showcase">Örnekleri gör</a>
+          </div>
+          <div class="hero-highlights" aria-label="Hizmet avantajları">
+            <span>Web & mobil uyumlu</span>
+            <span>Markaya özel tasarım</span>
+            <span>Yayına hazır teslim</span>
+          </div>
+        </div>
+
+        <div class="hero-product" aria-label="Yazılım sistemi önizlemesi">
+          <div class="device desktop-device">
+            <div class="window-bar">
+              <div class="window-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="window-address">sehaseyazilim.com / web-tasarim</span>
+            </div>
+            <div class="website-live-preview">
+              <img
+                src="assets/site/luma-home-preview.png"
+                alt="Luma Home modern mobilya satış sitesi örnek tasarımı"
+              />
+            </div>
+          </div>
+          <div class="device phone-device">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <span class="status-pill">QR Menü</span>
+              <h3>Nova Cafe</h3>
+              <div class="mini-product">
+                <img
+                  src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=500&q=80"
+                  alt="Burger menü ürünü"
+                />
+                <div>
+                  <strong>Dana Burger</strong>
+                  <span>₺260</span>
+                </div>
+              </div>
+              <button type="button">Sepete ekle</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section promo-gallery" aria-label="Çalışma alanları">
+        <div class="promo-heading">
+          <div>
+            <p class="eyebrow">Çalışma alanlarımız</p>
+            <h2>Web, mobil ve QR sistemlerini aynı kalite çizgisinde tasarlıyoruz.</h2>
+          </div>
+          <p>
+            İşletmenin dijital yüzünü yalnızca bir ekran olarak değil; satış, tanıtım,
+            sipariş, takip ve iletişim akışlarını bir arada taşıyan yaşayan bir sistem
+            olarak ele alıyoruz.
+          </p>
+        </div>
+
+        <div class="promo-grid">
+          <article class="promo-card">
+            <img
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80"
+              alt="Web sitesi analiz paneli"
+            />
+            <div>
+              <span>Web sitesi</span>
+              <h3>Kurumsal tanıtım</h3>
+              <p>Markayı anlatan, hızlı açılan, mobil uyumlu ve iletişimi kolaylaştıran sayfalar.</p>
+              <a href="website-demo.html">Website örneğini aç</a>
+            </div>
+          </article>
+
+          <article class="promo-card">
+            <img
+              src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=80"
+              alt="E-ticaret ödeme deneyimi"
+            />
+            <div>
+              <span>Web sitesi</span>
+              <h3>E-ticaret ve ödeme</h3>
+              <p>Ürün listeleme, sepet, ödeme ve sipariş takibiyle satışa hazır web altyapıları.</p>
+              <a href="#website-solution">Web paketlerini incele</a>
+            </div>
+          </article>
+
+          <article class="promo-card">
+            <img
+              src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=900&q=80"
+              alt="Mobil uygulama ekranı"
+            />
+            <div>
+              <span>Mobil uygulama</span>
+              <h3>Kullanıcı uygulamaları</h3>
+              <p>Randevu, üyelik, bildirim, sipariş ve takip akışları için sade mobil deneyimler.</p>
+              <a href="mobile-demo.html">Mobil örneği aç</a>
+            </div>
+          </article>
+
+          <article class="promo-card">
+            <img
+              src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=80"
+              alt="Şirket operasyon yönetimi"
+            />
+            <div>
+              <span>Mobil uygulama</span>
+              <h3>Operasyon ve saha takibi</h3>
+              <p>Personel, görev, üretim, servis ve rapor ekranlarını tek mobil akışta toplarız.</p>
+              <a href="#mobile-solution">Mobil modelleri incele</a>
+            </div>
+          </article>
+
+          <article class="promo-card">
+            <img
+              src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80"
+              alt="Restoran dijital menü deneyimi"
+            />
+            <div>
+              <span>QR menü</span>
+              <h3>Dijital menü</h3>
+              <p>Fotoğraflı ürünler, kategori yapısı, kampanya alanları ve çok dilli menü kurgusu.</p>
+              <a href="qr-demo.html">QR menü örneğini aç</a>
+            </div>
+          </article>
+
+          <article class="promo-card">
+            <img
+              src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+              alt="Restoranda masa siparişi"
+            />
+            <div>
+              <span>QR menü</span>
+              <h3>Masa siparişi</h3>
+              <p>Masa seçimi, sepete ekleme, not bırakma ve panelden sipariş yönetimi akışı.</p>
+              <a href="#qr-solution">QR menü sürecini incele</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section proof">
+        <div>
+          <strong>Web sitesi</strong>
+          <span>Kurumsal, ürün tanıtımı, rezervasyon ve satış sayfaları</span>
+        </div>
+        <div>
+          <strong>Mobil uygulama</strong>
+          <span>iOS / Android uyumlu kullanıcı ve personel ekranları</span>
+        </div>
+        <div>
+          <strong>Sistem yazılımı</strong>
+          <span>Panel, sipariş, rapor, stok ve kullanıcı yönetimi</span>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-heading center">
+          <p class="eyebrow">Çözümler</p>
+          <h2>İhtiyaca göre seçilen, sonradan geliştirilebilen dijital sistemler.</h2>
+          <p>
+            Her iş için aynı paketi önermiyoruz. İşletmenin hedefini, kullanıcı akışını
+            ve operasyon ihtiyacını anlayıp uygun çözüm modelini seçiyoruz.
+          </p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card">
+            <span>01</span>
+            <h3>Profesyonel web sitesi</h3>
+            <p>Markayı anlatan, güven veren, hızlı açılan ve mobilde düzgün çalışan web siteleri.</p>
+            <ul>
+              <li>Kurumsal site</li>
+              <li>Ürün / hizmet tanıtımı</li>
+              <li>Form, WhatsApp, harita ve randevu akışı</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <span>02</span>
+            <h3>QR menü ve sipariş sistemi</h3>
+            <p>Restoran ve kafeler için fotoğraflı menü, sepet, masa seçimi ve sipariş akışı.</p>
+            <ul>
+              <li>Yemek, içecek, tatlı kategorileri</li>
+              <li>Sepet ve ödeme özeti</li>
+              <li>Masa / paket servis seçenekleri</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <span>03</span>
+            <h3>Ödeme tabanlı e-ticaret</h3>
+            <p>Ürün listeleme, sepet, checkout ve sipariş sonrası bilgilendirme ekranları.</p>
+            <ul>
+              <li>Kartla ödeme altyapısı</li>
+              <li>Sipariş takip ekranı</li>
+              <li>Kampanya ve kupon yapısı</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <span>04</span>
+            <h3>Mobil uygulama</h3>
+            <p>Kullanıcıların tekrar sipariş verebildiği, kampanyaları takip ettiği mobil deneyimler.</p>
+            <ul>
+              <li>Sadakat ve puan sistemi</li>
+              <li>Bildirim ve kampanya ekranları</li>
+              <li>iOS / Android uyumlu geliştirme</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <span>05</span>
+            <h3>İş takip paneli</h3>
+            <p>Talep, teklif, ödeme, görev ve süreç durumlarını tek yerden yönetme.</p>
+            <ul>
+              <li>Talep ve kayıt listesi</li>
+              <li>Durum, not ve görev takibi</li>
+              <li>Rapor ve performans özetleri</li>
+            </ul>
+          </article>
+          <article class="service-card">
+            <span>06</span>
+            <h3>Özel sistem yazılımı</h3>
+            <p>Hazır paketlerin yetmediği durumlarda işletmeye göre tasarlanan özel çözümler.</p>
+            <ul>
+              <li>Rol bazlı kullanıcı yapısı</li>
+              <li>Raporlama ve otomasyon</li>
+              <li>Harici servis entegrasyonları</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section showcase" id="showcase">
+        <div class="section-heading center">
+          <p class="eyebrow">Örnek çalışmalar</p>
+          <h2>Farklı ihtiyaçlar için hazırlanabilecek arayüz ve sistem modelleri.</h2>
+          <p>
+            Aşağıdaki çalışmalar, farklı sektörlerde kurulabilecek sistemlerin kapsamını
+            ve kullanım mantığını anlatır. Renk, içerik, akış ve özellikler marka yapısına göre planlanır.
+          </p>
+        </div>
+
+        <div class="solution-block" id="qr-solution">
+          <div class="solution-heading">
+            <p class="eyebrow">QR menü sistemleri</p>
+            <h3>Restoran ve kafeler için dijital menü, ürün tanıtımı ve sipariş akışı.</h3>
+          </div>
+
+          <div class="external-demo-card">
+            <div>
+              <p class="eyebrow">QR menü önizlemesi</p>
+              <h3>QR okutulduğunda açılan modern restoran menüsü.</h3>
+              <p>
+                Restoran ve kafeler için kategori yapısı, ürün fotoğrafları, fiyatlar,
+                sepet akışı ve masa siparişi tek bir mobil arayüzde toplanır.
+              </p>
+              <div class="demo-actions">
+                <a class="button primary" href="qr-demo.html" target="_blank">
+                  QR menü örneğini aç
+                </a>
+                <a class="button secondary" href="#showcase">
+                  Paket seçeneklerini incele
+                </a>
+              </div>
+            </div>
+            <div class="demo-device">
+              <span class="browser-dot-row"><i></i><i></i><i></i></span>
+              <strong>Sehase QR Menü</strong>
+              <p>Mobil restoran menüsü</p>
+              <small>Fotoğraflı menü ve sipariş akışı</small>
+            </div>
+          </div>
+
+          <div class="package-grid">
+            <article class="package-card highlighted">
+              <img
+                src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80"
+                alt="Restoran masasında QR menü deneyimi"
+              />
+              <div>
+                <span>QR Menü Basic</span>
+                <h4>Videosuz, hızlı ve ekonomik dijital menü</h4>
+                <p>
+                  Giriş yapmadan açılır. Kategoriler, ürün fotoğrafları, açıklamalar,
+                  fiyatlar ve işletme bilgileri net biçimde gösterilir.
+                </p>
+                <ul>
+                  <li>Yemek, içecek, tatlı kategorileri</li>
+                  <li>Fotoğraflı ürün kartları</li>
+                  <li>QR kodla masadan erişim</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="package-card">
+              <img
+                src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+                alt="Restoran iç mekanında ürün tanıtımı"
+              />
+              <div>
+                <span>QR Menü Pro</span>
+                <h4>Videolu ürün tanıtımı ve daha güçlü sunum</h4>
+                <p>
+                  Öne çıkan ürünlerde kısa video alanı, kampanya bölümü ve ürün hikayesi
+                  kullanılır. Özellikle premium restoran ve konsept kafeler için uygundur.
+                </p>
+                <ul>
+                  <li>Video destekli ürün vitrini</li>
+                  <li>Kampanya ve önerilen ürün alanı</li>
+                  <li>Markaya özel renk ve tasarım</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="package-card">
+              <img
+                src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?auto=format&fit=crop&w=900&q=80"
+                alt="Kafe masasında sipariş deneyimi"
+              />
+              <div>
+                <span>QR Sipariş</span>
+                <h4>Sepet, masa siparişi ve ödeme adımı</h4>
+                <p>
+                  Ziyaretçi ürünü seçer, not ekler, masa numarasıyla sipariş oluşturur.
+                  İstenirse ödeme altyapısı ve işletme paneliyle birlikte çalışır.
+                </p>
+                <ul>
+                  <li>Sepet ve sipariş özeti</li>
+                  <li>Masa / paket servis seçimi</li>
+                  <li>Panelden ürün ve fiyat yönetimi</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="live-menu-demo">
+            <div class="demo-copy">
+              <p class="eyebrow">Canlı küçük örnek</p>
+              <h3>Menü, kategori ve sepet akışının küçük önizlemesi.</h3>
+              <p>
+                Ürünler kategoriye göre filtrelenir, sepete eklenir ve toplam tutar
+                anında güncellenir.
+              </p>
+            </div>
+            <div class="menu-system">
+              <div class="menu-banner">
+                <div>
+                  <span>Nova Cafe & Bistro</span>
+                  <strong>Bugünün menüsü</strong>
+                </div>
+                <small>Açık</small>
+              </div>
+              <div class="category-tabs" aria-label="Menü kategorileri">
+                <button class="category-tab active" type="button" data-category="all">Tümü</button>
+                <button class="category-tab" type="button" data-category="food">Yemek</button>
+                <button class="category-tab" type="button" data-category="drink">İçecek</button>
+                <button class="category-tab" type="button" data-category="dessert">Tatlı</button>
+              </div>
+              <div class="product-grid" aria-live="polite"></div>
+              <div class="cart-panel">
+                <div>
+                  <strong>Örnek sepet</strong>
+                  <span class="cart-empty">Henüz ürün eklenmedi.</span>
+                </div>
+                <div class="cart-items"></div>
+                <div class="cart-total">
+                  <span>Toplam</span>
+                  <strong class="total">₺0</strong>
+                </div>
+                <button class="button primary checkout-button" type="button">Ödeme ekranını göster</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="qr-delivery">
+            <div class="qr-steps">
+              <div class="solution-heading compact">
+                <p class="eyebrow">Nasıl aktif edilir?</p>
+                <h3>İçerik toplamadan fiziksel QR teslimine kadar planlı ilerleriz.</h3>
+              </div>
+              <div class="timeline-list">
+                <article>
+                  <span>1</span>
+                  <div>
+                    <h4>İçerik ve ürün toplama</h4>
+                    <p>Menü kategorileri, ürün isimleri, fiyatlar, açıklamalar, fotoğraflar ve işletme bilgileri alınır.</p>
+                    <strong>1 iş günü</strong>
+                  </div>
+                </article>
+                <article>
+                  <span>2</span>
+                  <div>
+                    <h4>Arayüz kurulumu</h4>
+                    <p>İşletmeye özel renkler, logo, ürün kartları ve örnek QR bağlantısı hazırlanır.</p>
+                    <strong>1-2 iş günü</strong>
+                  </div>
+                </article>
+                <article>
+                  <span>3</span>
+                  <div>
+                    <h4>Onay ve revize</h4>
+                    <p>Telefon önizlemesi üzerinden kategori, ürün metni, fiyat ve tasarım düzeltmeleri yapılır.</p>
+                    <strong>1 iş günü</strong>
+                  </div>
+                </article>
+                <article>
+                  <span>4</span>
+                  <div>
+                    <h4>Yayın ve fiziksel QR teslimi</h4>
+                    <p>Domain/hosting bağlantısı yapılır, QR kodlar üretilir ve seçilen materyale baskı hazırlanır.</p>
+                    <strong>2-4 iş günü</strong>
+                  </div>
+                </article>
+              </div>
+            </div>
+
+            <aside class="material-picker">
+              <p class="eyebrow">Fiziksel QR materyali</p>
+              <h3>QR kod masada nasıl duracak?</h3>
+              <p>
+                İşletmenin konseptine göre baskı materyali seçilir. Seçim teslim süresini
+                ve maliyeti etkiler; bu alan teklif sırasında netleştirilir.
+              </p>
+              <div class="material-options" aria-label="QR baskı materyali seçenekleri">
+                <button class="material-option active" type="button" data-material="Plastik masa kartı" data-time="2-3 iş günü">
+                  Plastik
+                </button>
+                <button class="material-option" type="button" data-material="Ahşap masa standı" data-time="4-6 iş günü">
+                  Ahşap
+                </button>
+                <button class="material-option" type="button" data-material="Metal masa plaketi" data-time="5-7 iş günü">
+                  Metal
+                </button>
+                <button class="material-option" type="button" data-material="Sticker / etiket baskı" data-time="1-2 iş günü">
+                  Sticker
+                </button>
+              </div>
+              <div class="material-result">
+                <span>Seçilen materyal</span>
+                <strong class="selected-material">Plastik masa kartı</strong>
+                <small class="selected-time">Tahmini fiziksel teslim: 2-3 iş günü</small>
+              </div>
+            </aside>
+          </div>
+        </div>
+
+        <div class="solution-block" id="website-solution">
+          <div class="solution-heading">
+            <p class="eyebrow">Web sitesi modelleri</p>
+            <h3>Tanıtım, satış, randevu ve takip ihtiyaçları için web çözümleri.</h3>
+          </div>
+
+          <div class="external-demo-card website-demo-card">
+            <div>
+              <p class="eyebrow">Website önizlemesi</p>
+              <h3>Tanıtım, ürün vitrini ve satış akışını bir araya getiren web modeli.</h3>
+              <p>
+                Kampanya alanı, ürün vitrini, sepete ekleme, teklif formu,
+                referans yorumları ve özellik anlatımı tek bir web deneyiminde toplanır.
+              </p>
+              <div class="demo-actions">
+                <a class="button primary" href="website-demo.html" target="_blank">
+                  Website örneğini aç
+                </a>
+                <a class="button secondary" href="#contact">
+                  Website teklifi iste
+                </a>
+              </div>
+            </div>
+            <div class="demo-device">
+              <span class="browser-dot-row"><i></i><i></i><i></i></span>
+              <strong>Sehase Website</strong>
+              <p>Tanıtım + e-ticaret + teklif formu</p>
+              <small>Satışa hazır web kurgusu</small>
+            </div>
+          </div>
+
+          <div class="package-grid">
+            <article class="website-card restaurant-site">
+              <span>Kurumsal Web</span>
+              <h4>Güven veren tanıtım sitesi</h4>
+              <p>
+                İşletmenin kim olduğunu, ne sunduğunu ve ziyaretçinin nasıl iletişime
+                geçeceğini net anlatır. Yeni başlayan işletmeler için en doğru ilk adım.
+              </p>
+              <strong>Kurulum + hosting + iletişim formu</strong>
+            </article>
+            <article class="website-card ecommerce-site">
+              <span>Satış Odaklı Web</span>
+              <h4>Ürün, sepet ve ödeme akışı</h4>
+              <p>
+                Ürün satışı yapan işletmeler için katalog, sepet, ödeme özeti, kampanya
+                ve sipariş sonrası bilgilendirme ekranları hazırlanır.
+              </p>
+              <strong>Ürün yönetimi + ödeme + sipariş takibi</strong>
+            </article>
+            <article class="website-card booking-site">
+              <span>Randevu / Takip Web</span>
+              <h4>Hizmet işletmeleri için takip sistemi</h4>
+              <p>
+                Klinik, spor salonu, danışmanlık ve servis işletmeleri için randevu,
+                başvuru, kayıt takip ve durum güncelleme akışları kurulabilir.
+              </p>
+              <strong>Randevu + panel + bildirim altyapısı</strong>
+            </article>
+          </div>
+        </div>
+
+        <div class="solution-block" id="mobile-solution">
+          <div class="solution-heading">
+            <p class="eyebrow">Mobil uygulama modelleri</p>
+            <h3>Sadakat, randevu ve operasyon süreçleri için mobil uygulama seçenekleri.</h3>
+          </div>
+
+          <div class="external-demo-card mobile-demo-card">
+            <div>
+              <p class="eyebrow">Mobil uygulama önizlemesi</p>
+              <h3>Şirket ve fabrika operasyonları için mobil takip uygulaması.</h3>
+              <p>
+                Üretim durumu, vardiya bilgisi, görev listesi, bakım talepleri ve
+                bildirimler tek mobil arayüzde toplanabilir.
+              </p>
+              <div class="demo-actions">
+                <a class="button primary" href="mobile-demo.html" target="_blank">
+                  Mobil uygulama örneğini aç
+                </a>
+                <a class="button secondary" href="#contact">
+                  Mobil uygulama teklifi iste
+                </a>
+              </div>
+            </div>
+            <div class="demo-device">
+              <span class="browser-dot-row"><i></i><i></i><i></i></span>
+              <strong>Sehase Mobile</strong>
+              <p>Fabrika operasyon uygulaması</p>
+              <small>Görev, vardiya ve üretim takibi</small>
+            </div>
+          </div>
+
+          <div class="mobile-model-grid">
+            <article class="mobile-model">
+              <div class="app-phone compact-phone">
+                <span class="phone-notch"></span>
+                <div class="app-header">
+                  <small>Sadakat</small>
+                  <strong>1.240 puan</strong>
+                </div>
+                <div class="points-card">
+                  <span>Bugüne özel</span>
+                  <strong>%15</strong>
+                </div>
+              </div>
+              <div>
+                <span>Restoran / Kafe App</span>
+                <h4>Sipariş, kampanya ve sadakat uygulaması</h4>
+                <p>Tekrar sipariş, puan, favori ürün ve kampanya bildirimiyle kullanıcı bağlılığı sağlar.</p>
+              </div>
+            </article>
+            <article class="mobile-model">
+              <div class="app-phone compact-phone service-phone">
+                <span class="phone-notch"></span>
+                <div class="app-header">
+                  <small>Randevu</small>
+                  <strong>14:30</strong>
+                </div>
+                <div class="app-row">
+                  <span>Durum</span>
+                  <strong>Onaylandı</strong>
+                </div>
+              </div>
+              <div>
+                <span>Hizmet App</span>
+                <h4>Randevu ve takip uygulaması</h4>
+                <p>Randevu alma, işlem durumu, hatırlatma ve kayıt süreçlerini kolaylaştırır.</p>
+              </div>
+            </article>
+            <article class="mobile-model">
+              <div class="app-phone compact-phone panel-phone">
+                <span class="phone-notch"></span>
+                <div class="app-header">
+                  <small>Personel</small>
+                  <strong>Görev listesi</strong>
+                </div>
+                <div class="app-row">
+                  <span>Tamamlanan</span>
+                  <strong>18 / 24</strong>
+                </div>
+              </div>
+              <div>
+                <span>Operasyon App</span>
+                <h4>Personel ve saha takip uygulaması</h4>
+                <p>Görev, teslimat, stok kontrolü veya saha ekibi takibi gibi iç operasyonları destekler.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="solution-block" id="panel-solution">
+          <div class="solution-heading">
+            <p class="eyebrow">İş takip paneli</p>
+            <h3>Talep, teklif, satış ve operasyon süreçlerini tek panelden yönetme.</h3>
+          </div>
+
+          <div class="external-demo-card panel-demo-card">
+            <div>
+              <p class="eyebrow">Panel sistemi</p>
+              <h3>Takip edilmesi gereken bütün kayıtları tek ekranda toparlayan yönetim paneli.</h3>
+              <p>
+                Yeni talepler, teklif aşaması, aktif kayıtlar, ödeme durumu, görevler
+                ve görüşme notları düzenli bir yönetim akışında toplanır.
+              </p>
+              <div class="demo-actions">
+                <a class="button primary" href="user-panel-demo.html" target="_blank">
+                  İş takip panelini aç
+                </a>
+                <a class="button secondary" href="#contact">
+                  Panel teklifi iste
+                </a>
+              </div>
+            </div>
+            <div class="demo-device panel-preview-device">
+              <span class="browser-dot-row"><i></i><i></i><i></i></span>
+              <strong>Sehase İş Paneli</strong>
+              <p>CRM + görev + durum takibi</p>
+              <small>Filtrelenebilir kayıt ekranı</small>
+            </div>
+          </div>
+
+          <div class="package-grid">
+            <article class="website-card panel-site">
+              <span>Kayıt Takibi</span>
+              <h4>Görüşmeden teslimata kadar kayıt yönetimi</h4>
+              <p>
+                Her kayıt için iletişim bilgisi, talep konusu, son görüşme notu,
+                teklif durumu ve bir sonraki aksiyon kayıt altında tutulur.
+              </p>
+              <strong>Talep + teklif + görüşme notları</strong>
+            </article>
+            <article class="website-card panel-site">
+              <span>Operasyon Takibi</span>
+              <h4>Görev, sorumlu ve teslim tarihi akışı</h4>
+              <p>
+                Ekip içi görevler, öncelikler, teslim tarihleri ve tamamlanma durumları
+                panel üzerinden takip edilir.
+              </p>
+              <strong>Görev + sorumlu + takvim</strong>
+            </article>
+            <article class="website-card panel-site">
+              <span>Raporlama</span>
+              <h4>Satış, dönüşüm ve performans özetleri</h4>
+              <p>
+                Günlük talepler, kazanılan işler, bekleyen ödemeler ve süreç performansı
+                anlaşılır metriklerle gösterilir.
+              </p>
+              <strong>Grafik + filtre + durum özeti</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section process" id="process">
+        <div class="section-heading center">
+          <p class="eyebrow">Nasıl ilerliyoruz?</p>
+          <h2>Projeyi birlikte netleştirerek, onaylı adımlarla geliştiriyoruz.</h2>
+          <p>
+            Süreç boyunca tek taraflı karar vermeyiz. İhtiyacı birlikte netleştirir,
+            ekranları aşama aşama paylaşır, geri bildirimleri plana dahil eder ve belirlenen
+            teslim takvimine göre ilerleriz.
+          </p>
+        </div>
+        <div class="process-grid">
+          <article>
+            <span>1</span>
+            <h3>Ön görüşme ve ihtiyaç analizi</h3>
+            <p>İşletmenin hedefini, kullanıcı kitlesini, mevcut problemlerini ve beklenen özellikleri çıkarırız.</p>
+          </article>
+          <article>
+            <span>2</span>
+            <h3>Kapsam ve teslim planı</h3>
+            <p>İlk sürümde yapılacakları, sonradan eklenecek geliştirmeleri ve teslim süresini netleştiririz.</p>
+          </article>
+          <article>
+            <span>3</span>
+            <h3>Arayüz tasarımı ve onay</h3>
+            <p>Ana ekranları hazırlar, görüşleri alır ve onaylanan tasarım üzerinden ilerleriz.</p>
+          </article>
+          <article>
+            <span>4</span>
+            <h3>Geliştirme ve ara kontroller</h3>
+            <p>Web, mobil uygulama veya panel geliştirilirken belirli aşamalarda kontrol ekranları paylaşırız.</p>
+          </article>
+          <article>
+            <span>5</span>
+            <h3>Test, revize ve teslim</h3>
+            <p>İçerik, form, ödeme, sipariş, panel ve mobil akışlar test edilir; belirlenen sürede teslim edilir.</p>
+          </article>
+          <article>
+            <span>6</span>
+            <h3>Yayın ve geliştirme desteği</h3>
+            <p>Domain, hosting, bakım, yeni özellik ve entegrasyon ihtiyaçlarında sistemi büyütmeye devam ederiz.</p>
+          </article>
+        </div>
+
+        <div class="process-note">
+          <strong>Kontrollü ilerleme modeli</strong>
+          <p>
+            Her proje için kapsam, teslim tarihi, revize adımları ve yayın sonrası destek başlıkları
+            baştan konuşulur. Böylece işletme ne zaman ne alacağını bilir; ekip de aynı hedefe
+            bağlı kalarak sistemi düzenli biçimde geliştirir.
+          </p>
+        </div>
+      </section>
+
+      <section class="section team" id="team">
+        <div class="about-preview">
+          <div class="team-copy">
+            <p class="eyebrow">Hakkımızda</p>
+            <h2>Ekibimiz, işletmeler için sürdürülebilir dijital sistemler geliştirmeye odaklanır.</h2>
+            <p>
+              Sehase Yazılım’da web sitesi, QR menü, mobil uygulama ve özel yönetim paneli
+              projelerini tek ekip yaklaşımıyla ele alırız. Her projede analiz, tasarım,
+              geliştirme, test ve yayın aşamalarını birlikte yönetir; gelen geri
+              bildirimlerini sürecin doğal bir parçası olarak değerlendiririz.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="about.html">Ekibi tanı</a>
+              <a class="button secondary" href="#contact">Görüşme talebi oluştur</a>
+            </div>
+          </div>
+
+          <div class="about-summary-card">
+            <span>Sehase Yazılım Ekibi</span>
+            <strong>3 bilgisayar mühendisi</strong>
+            <p>Web, mobil uygulama, QR menü ve işletme panelleri için uçtan uca yazılım çözümleri geliştiriyoruz.</p>
+            <small>Tek ekip, net süreç, merkezi iletişim.</small>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="contact-copy">
+          <p class="eyebrow">Teklif al</p>
+          <h2>İşletmenin ihtiyacını yaz, hangi sistemin mantıklı olduğunu birlikte netleştirelim.</h2>
+          <p>
+            İlk görüşmede hangi özelliklerin ilk sürümde olması
+            gerektiğini ve sonradan nelerin eklenebileceğini açıkça çıkarırız.
+          </p>
+        </div>
+
+        <form
+          class="contact-form"
+          action="https://formsubmit.co/ajax/ozerhalit02@gmail.com"
+          method="POST"
+          novalidate
+        >
+          <input type="hidden" name="_subject" value="Sehase Yazılım - Yeni görüşme talebi" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <input
+            type="hidden"
+            name="_autoresponse"
+            value="Mesajınız bize ulaştı. En kısa sürede size dönüş sağlayacağız. Sehase Yazılım"
+          />
+          <label>
+            Ad Soyad
+            <input type="text" name="name" placeholder="Adını yaz" required />
+          </label>
+          <label>
+            E-posta
+            <input type="email" name="email" placeholder="ornek@mail.com" required />
+          </label>
+          <label>
+            İhtiyaç
+            <select name="need" required>
+              <option value="">Bir seçenek seç</option>
+              <option>Web sitesi</option>
+              <option>QR menü / sipariş sistemi</option>
+              <option>Ödeme tabanlı e-ticaret</option>
+              <option>Mobil uygulama</option>
+              <option>Özel sistem yazılımı</option>
+            </select>
+          </label>
+          <label>
+            Mesaj
+            <textarea name="message" rows="4" placeholder="İşletme ve istenen özellikler hakkında kısa bilgi" required></textarea>
+          </label>
+          <button class="button primary" type="submit">Görüşme talebi gönder</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <div>
+          <strong>Sehase Yazılım</strong>
+          <p>
+            Web sitesi, mobil uygulama, QR menü ve işletme yazılımlarında planlama,
+            tasarım, geliştirme ve yayın desteği.
+          </p>
+        </div>
+
+        <nav class="footer-links" aria-label="Alt menü">
+          <a href="#services">Çözümler</a>
+          <a href="#showcase">Örnekler</a>
+          <a href="about.html">Biz Kimiz</a>
+          <a href="#contact">İletişim</a>
+        </nav>
+
+        <div class="footer-social">
+          <span>Bizi Takip Edin</span>
+          <div>
+            <a href="#contact" aria-label="Instagram">IG</a>
+            <a href="#contact" aria-label="YouTube">YT</a>
+            <a href="#contact" aria-label="LinkedIn">IN</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Türkiye / Türkçe</span>
+        <a href="#home">Gizlilik Politikası</a>
+        <a href="#home">Kişisel Veriler</a>
+        <a href="#home">Kullanım Şartları</a>
+        <button class="cookie-button" type="button">Çerez Tercihleri</button>
+        <a class="back-top" href="#home" aria-label="Yukarı çık">↑</a>
+      </div>
+    </footer>
+
+    <div class="cookie-panel" role="dialog" aria-label="Çerez tercihleri" aria-hidden="true">
+      <div>
+        <p class="eyebrow">Çerez yönetimi</p>
+        <h3>Çerez tercihlerini düzenle</h3>
+        <p>
+          Zorunlu çerezler siteyi çalıştırmak için kullanılır. Analitik ve pazarlama
+          çerezleri ise deneyimi iyileştirmek ve iletişim performansını ölçmek için
+          tercihine bağlıdır.
+        </p>
+      </div>
+
+      <label class="cookie-option">
+        <span>
+          <strong>Zorunlu</strong>
+          <small>Güvenlik, form ve temel site işleyişi.</small>
+        </span>
+        <input type="checkbox" checked disabled />
+      </label>
+      <label class="cookie-option">
+        <span>
+          <strong>Analitik</strong>
+          <small>Sayfa performansı ve ziyaret akışı ölçümü.</small>
+        </span>
+        <input type="checkbox" />
+      </label>
+      <label class="cookie-option">
+        <span>
+          <strong>Pazarlama</strong>
+          <small>Reklam ve kampanya geri dönüşlerinin takibi.</small>
+        </span>
+        <input type="checkbox" />
+      </label>
+
+      <div class="cookie-actions">
+        <button class="cookie-close" type="button">Kapat</button>
+        <button class="cookie-save" type="button">Tercihleri kaydet</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
